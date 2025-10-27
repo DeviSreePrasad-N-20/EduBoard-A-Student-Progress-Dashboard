@@ -1,0 +1,51 @@
+{
+  "name": "project-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Object-Oriented Software Engineering Project Analysis System",
+  "keywords": [
+    "project-analyzer",
+    "code-analysis",
+    "software-engineering",
+    "object-oriented-programming",
+    "typescript",
+    "react",
+    "nextjs"
+  ],
+  "license": "MIT",
+  "author": "Your Name",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "next lint",
+    "start": "next start",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@radix-ui/react-alert-dialog": "latest",
+    "@radix-ui/react-dialog": "^1.0.5",
+    "@radix-ui/react-label": "latest",
+    "@radix-ui/react-progress": "^1.0.3",
+    "@radix-ui/react-select": "^2.0.0",
+    "@radix-ui/react-tabs": "^1.0.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.454.0",
+    "next": "15.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "tailwind-merge": "^2.5.5",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "15.0.0",
+    "postcss": "^8.5",
+    "tailwindcss": "^3.3.5",
+    "typescript": "^5"
+  }
+}
